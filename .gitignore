@@ -53,9 +53,13 @@ backend/tmp/
 
 frontend/node_modules/
 
-# Expo (if using Expo)
+# Expo (managed workflow: ignore generated native dirs if present)
 frontend/.expo/
 frontend/.expo-shared/
+frontend/expo-env.d.ts
+frontend/web-build/
+frontend/ios/
+frontend/android/
 
 # React Native / Metro
 frontend/.metro-health-check*
@@ -63,13 +67,18 @@ frontend/metro.config.js.cache
 frontend/metro-cache/
 frontend/packager-info.json
 
+# NativeWind / Tailwind (Expo)
+frontend/.nativewind/
+
 # Android
 frontend/android/.gradle/
+frontend/android/.kotlin/
 frontend/android/app/build/
 frontend/android/build/
 frontend/android/local.properties
 frontend/android/*.keystore
 frontend/android/*.jks
+frontend/android/*.orig.*
 
 # iOS
 frontend/ios/Pods/
@@ -96,3 +105,6 @@ coverage/
 *.pem
 *.key
 *.crt
+*.p8
+*.p12
+*.mobileprovision
